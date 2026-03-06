@@ -1,0 +1,97 @@
+[0.000000] (-) TimerEvent: {}
+[0.000134] (cpp_modbus) JobQueued: {'identifier': 'cpp_modbus', 'dependencies': OrderedDict()}
+[0.000342] (cpp_modbus) JobStarted: {'identifier': 'cpp_modbus'}
+[0.007111] (cpp_modbus) JobProgress: {'identifier': 'cpp_modbus', 'progress': 'cmake'}
+[0.012160] (cpp_modbus) JobProgress: {'identifier': 'cpp_modbus', 'progress': 'build'}
+[0.013349] (cpp_modbus) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/sanah/Documents/imu/build/cpp_modbus', '--', '-j8', '-l8'], 'cwd': '/home/sanah/Documents/imu/build/cpp_modbus', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'sanah'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/sanah/Documents/imu/install/cpp_modbus/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/sanah'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2372'), ('SYSTEMD_EXEC_PID', '3436'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4543'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/sanah/Documents/imu/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'sanah'), ('JOURNAL_STREAM', '8:28909'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sanah'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/sanah/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/sanah-Latitude-5410:@/tmp/.ICE-unix/2589,unix/sanah-Latitude-5410:/tmp/.ICE-unix/2589'), ('INVOCATION_ID', 'b425d5abacac48beb484e274ef431d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.XI8YK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/sanah/Documents/imu/install/cpp_modbus:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:424a6063-2ba9-465e-849e-dd607ec1ff09'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/sanah/Documents/imu/build/cpp_modbus'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/sanah/Documents/imu/install/cpp_modbus:/opt/ros/humble')]), 'shell': False}
+[0.049336] (cpp_modbus) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.099602] (-) TimerEvent: {}
+[0.199924] (-) TimerEvent: {}
+[0.201302] (cpp_modbus) StdoutLine: {'line': b'-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.239205] (cpp_modbus) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.242432] (cpp_modbus) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.249828] (cpp_modbus) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.261474] (cpp_modbus) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.275746] (cpp_modbus) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.300034] (-) TimerEvent: {}
+[0.319312] (cpp_modbus) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.323167] (cpp_modbus) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.400197] (-) TimerEvent: {}
+[0.427926] (cpp_modbus) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.487257] (cpp_modbus) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[0.500298] (-) TimerEvent: {}
+[0.525360] (cpp_modbus) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.19 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[0.600441] (-) TimerEvent: {}
+[0.644402] (cpp_modbus) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.700599] (-) TimerEvent: {}
+[0.721822] (cpp_modbus) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[0.723146] (cpp_modbus) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[0.723335] (cpp_modbus) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[0.723450] (cpp_modbus) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[0.724271] (cpp_modbus) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[0.724409] (cpp_modbus) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[0.724838] (cpp_modbus) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.725516] (cpp_modbus) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.725976] (cpp_modbus) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[0.727055] (cpp_modbus) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[0.727268] (cpp_modbus) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[0.727785] (cpp_modbus) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.730820] (cpp_modbus) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.747184] (cpp_modbus) StdoutLine: {'line': b'-- Generating done\n'}
+[0.752413] (cpp_modbus) StdoutLine: {'line': b'-- Build files have been written to: /home/sanah/Documents/imu/build/cpp_modbus\n'}
+[0.783589] (cpp_modbus) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target cpp_modbus\x1b[0m\n'}
+[0.800709] (-) TimerEvent: {}
+[0.805729] (cpp_modbus) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/cpp_modbus.dir/src/modbus.cpp.o\x1b[0m\n'}
+[0.900861] (-) TimerEvent: {}
+[1.001392] (-) TimerEvent: {}
+[1.059819] (cpp_modbus) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sanah/Documents/imu/src/cpp_modbus/src/modbus.cpp:193:2:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kstray \xe2\x80\x98\x1b[01m\x1b[K#\x1b[m\x1b[K\xe2\x80\x99 in program\n'}
+[1.060126] (cpp_modbus) StderrLine: {'line': b'  193 | }\x1b[01;31m\x1b[K#\x1b[m\x1b[Kinclude "rclcpp/rclcpp.hpp"\n'}
+[1.060244] (cpp_modbus) StderrLine: {'line': b'      |  \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[1.101608] (-) TimerEvent: {}
+[1.202066] (-) TimerEvent: {}
+[1.302462] (-) TimerEvent: {}
+[1.402880] (-) TimerEvent: {}
+[1.503231] (-) TimerEvent: {}
+[1.603593] (-) TimerEvent: {}
+[1.704012] (-) TimerEvent: {}
+[1.804394] (-) TimerEvent: {}
+[1.904756] (-) TimerEvent: {}
+[2.005102] (-) TimerEvent: {}
+[2.105532] (-) TimerEvent: {}
+[2.205897] (-) TimerEvent: {}
+[2.306288] (-) TimerEvent: {}
+[2.406685] (-) TimerEvent: {}
+[2.507088] (-) TimerEvent: {}
+[2.607551] (-) TimerEvent: {}
+[2.707913] (-) TimerEvent: {}
+[2.808254] (-) TimerEvent: {}
+[2.908728] (-) TimerEvent: {}
+[3.009197] (-) TimerEvent: {}
+[3.109617] (-) TimerEvent: {}
+[3.210067] (-) TimerEvent: {}
+[3.310519] (-) TimerEvent: {}
+[3.395876] (cpp_modbus) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sanah/Documents/imu/src/cpp_modbus/src/modbus.cpp:193:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kinclude\x1b[m\x1b[K\xe2\x80\x99 does not name a type\n'}
+[3.396176] (cpp_modbus) StderrLine: {'line': b'  193 | }#\x1b[01;31m\x1b[Kinclude\x1b[m\x1b[K "rclcpp/rclcpp.hpp"\n'}
+[3.396298] (cpp_modbus) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[3.396410] (cpp_modbus) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sanah/Documents/imu/src/cpp_modbus/src/modbus.cpp:378:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[3.396522] (cpp_modbus) StderrLine: {'line': b'  378 | int \x1b[01;31m\x1b[Kmain\x1b[m\x1b[K(int argc, char *argv[])\n'}
+[3.396631] (cpp_modbus) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.396757] (cpp_modbus) StderrLine: {'line': b'\x1b[01m\x1b[K/home/sanah/Documents/imu/src/cpp_modbus/src/modbus.cpp:186:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kint main(int, char**)\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[3.396874] (cpp_modbus) StderrLine: {'line': b'  186 | int \x1b[01;36m\x1b[Kmain\x1b[m\x1b[K(int argc, char *argv[])\n'}
+[3.396982] (cpp_modbus) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[3.410650] (-) TimerEvent: {}
+[3.511064] (-) TimerEvent: {}
+[3.611458] (-) TimerEvent: {}
+[3.711892] (-) TimerEvent: {}
+[3.812285] (-) TimerEvent: {}
+[3.912766] (-) TimerEvent: {}
+[4.013136] (-) TimerEvent: {}
+[4.113532] (-) TimerEvent: {}
+[4.213908] (-) TimerEvent: {}
+[4.314249] (-) TimerEvent: {}
+[4.365795] (cpp_modbus) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/cpp_modbus.dir/build.make:76: CMakeFiles/cpp_modbus.dir/src/modbus.cpp.o] Error 1\n'}
+[4.366110] (cpp_modbus) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/cpp_modbus.dir/all] Error 2\n'}
+[4.366323] (cpp_modbus) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[4.368490] (cpp_modbus) CommandEnded: {'returncode': 2}
+[4.386588] (cpp_modbus) JobEnded: {'identifier': 'cpp_modbus', 'rc': 2}
+[4.398783] (-) EventReactorShutdown: {}

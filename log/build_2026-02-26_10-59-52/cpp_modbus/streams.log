@@ -1,0 +1,10 @@
+[0.021s] Invoking command in '/home/sanah/Documents/imu/build/cpp_modbus': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/sanah/Documents/imu/build/cpp_modbus -- -j8 -l8
+[0.088s] [ 25%] [32mBuilding CXX object CMakeFiles/modbus.dir/src/modbus.cpp.o[0m
+[0.304s] [01m[K/home/sanah/Documents/imu/src/cpp_modbus/src/modbus.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Ktf2_ros/transform_broadcaster.h: No such file or directory
+[0.304s]     5 | #include [01;31m[K<tf2_ros/transform_broadcaster.h>[m[K
+[0.304s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.304s] compilation terminated.
+[0.312s] gmake[2]: *** [CMakeFiles/modbus.dir/build.make:76: CMakeFiles/modbus.dir/src/modbus.cpp.o] Error 1
+[0.312s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/modbus.dir/all] Error 2
+[0.313s] gmake: *** [Makefile:146: all] Error 2
+[0.318s] Invoked command in '/home/sanah/Documents/imu/build/cpp_modbus' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/sanah/Documents/imu/build/cpp_modbus -- -j8 -l8

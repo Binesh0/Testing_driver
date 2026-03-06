@@ -1,0 +1,24 @@
+[35m[1mConsolidate compiler generated dependencies of target modbus[0m
+[ 50%] Built target modbus
+[35m[1mConsolidate compiler generated dependencies of target cpp_modbus[0m
+[100%] Built target cpp_modbus
+-- Install configuration: ""
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/lib/libmodbus.so
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus//launch
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus//launch/modbus.py
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/lib/cpp_modbus/cpp_modbus
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/ament_index/resource_index/package_run_dependencies/cpp_modbus
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/ament_index/resource_index/parent_prefix_path/cpp_modbus
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/ament_prefix_path.sh
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/path.sh
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/path.dsv
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.bash
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.sh
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.zsh
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.dsv
+-- Installing: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/package.dsv
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/ament_index/resource_index/packages/cpp_modbus
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/cmake/cpp_modbusConfig.cmake
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/cmake/cpp_modbusConfig-version.cmake
+-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/package.xml

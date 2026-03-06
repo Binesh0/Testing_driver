@@ -1,0 +1,90 @@
+[0.000000] (-) TimerEvent: {}
+[0.000439] (cpp_modbus) JobQueued: {'identifier': 'cpp_modbus', 'dependencies': OrderedDict()}
+[0.000504] (cpp_modbus) JobStarted: {'identifier': 'cpp_modbus'}
+[0.008241] (cpp_modbus) JobProgress: {'identifier': 'cpp_modbus', 'progress': 'cmake'}
+[0.009028] (cpp_modbus) JobProgress: {'identifier': 'cpp_modbus', 'progress': 'build'}
+[0.009713] (cpp_modbus) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/sanah/Documents/imu/build/cpp_modbus', '--', '-j8', '-l8'], 'cwd': '/home/sanah/Documents/imu/build/cpp_modbus', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'sanah'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/sanah/Documents/imu/install/cpp_modbus/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/sanah'), ('OLDPWD', '/home/sanah'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2372'), ('SYSTEMD_EXEC_PID', '3436'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '589137'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/sanah/Documents/imu/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'sanah'), ('JOURNAL_STREAM', '8:28909'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sanah'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/sanah/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/sanah-Latitude-5410:@/tmp/.ICE-unix/2589,unix/sanah-Latitude-5410:/tmp/.ICE-unix/2589'), ('INVOCATION_ID', 'b425d5abacac48beb484e274ef431d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.XI8YK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/sanah/Documents/imu/install/cpp_modbus:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:ffdb425b-a465-4bd5-8c98-2172accb6b15'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/sanah/Documents/imu/build/cpp_modbus'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/sanah/Documents/imu/install/cpp_modbus:/opt/ros/humble')]), 'shell': False}
+[0.063461] (cpp_modbus) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target cpp_modbus\x1b[0m\n'}
+[0.083689] (cpp_modbus) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/cpp_modbus.dir/src/modbus.cpp.o\x1b[0m\n'}
+[0.099185] (-) TimerEvent: {}
+[0.199534] (-) TimerEvent: {}
+[0.299886] (-) TimerEvent: {}
+[0.400325] (-) TimerEvent: {}
+[0.500705] (-) TimerEvent: {}
+[0.601133] (-) TimerEvent: {}
+[0.701518] (-) TimerEvent: {}
+[0.801902] (-) TimerEvent: {}
+[0.902315] (-) TimerEvent: {}
+[1.002720] (-) TimerEvent: {}
+[1.103116] (-) TimerEvent: {}
+[1.203467] (-) TimerEvent: {}
+[1.303871] (-) TimerEvent: {}
+[1.404288] (-) TimerEvent: {}
+[1.504702] (-) TimerEvent: {}
+[1.605111] (-) TimerEvent: {}
+[1.705530] (-) TimerEvent: {}
+[1.805945] (-) TimerEvent: {}
+[1.906376] (-) TimerEvent: {}
+[2.006777] (-) TimerEvent: {}
+[2.107205] (-) TimerEvent: {}
+[2.207621] (-) TimerEvent: {}
+[2.308015] (-) TimerEvent: {}
+[2.408484] (-) TimerEvent: {}
+[2.508990] (-) TimerEvent: {}
+[2.609357] (-) TimerEvent: {}
+[2.709756] (-) TimerEvent: {}
+[2.810172] (-) TimerEvent: {}
+[2.910572] (-) TimerEvent: {}
+[3.010972] (-) TimerEvent: {}
+[3.111360] (-) TimerEvent: {}
+[3.211757] (-) TimerEvent: {}
+[3.312167] (-) TimerEvent: {}
+[3.412561] (-) TimerEvent: {}
+[3.512950] (-) TimerEvent: {}
+[3.613314] (-) TimerEvent: {}
+[3.713713] (-) TimerEvent: {}
+[3.814051] (-) TimerEvent: {}
+[3.914430] (-) TimerEvent: {}
+[4.014809] (-) TimerEvent: {}
+[4.115193] (-) TimerEvent: {}
+[4.215564] (-) TimerEvent: {}
+[4.315972] (-) TimerEvent: {}
+[4.416351] (-) TimerEvent: {}
+[4.516733] (-) TimerEvent: {}
+[4.617141] (-) TimerEvent: {}
+[4.717502] (-) TimerEvent: {}
+[4.817904] (-) TimerEvent: {}
+[4.918402] (-) TimerEvent: {}
+[5.018743] (-) TimerEvent: {}
+[5.119236] (-) TimerEvent: {}
+[5.158587] (cpp_modbus) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable cpp_modbus\x1b[0m\n'}
+[5.219365] (-) TimerEvent: {}
+[5.319746] (-) TimerEvent: {}
+[5.420051] (-) TimerEvent: {}
+[5.431619] (cpp_modbus) StdoutLine: {'line': b'[100%] Built target cpp_modbus\n'}
+[5.449150] (cpp_modbus) CommandEnded: {'returncode': 0}
+[5.450595] (cpp_modbus) JobProgress: {'identifier': 'cpp_modbus', 'progress': 'install'}
+[5.464189] (cpp_modbus) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/sanah/Documents/imu/build/cpp_modbus'], 'cwd': '/home/sanah/Documents/imu/build/cpp_modbus', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'sanah'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/sanah/Documents/imu/install/cpp_modbus/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/sanah'), ('OLDPWD', '/home/sanah'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2372'), ('SYSTEMD_EXEC_PID', '3436'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '589137'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/sanah/Documents/imu/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'sanah'), ('JOURNAL_STREAM', '8:28909'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'sanah'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/sanah/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/sanah-Latitude-5410:@/tmp/.ICE-unix/2589,unix/sanah-Latitude-5410:/tmp/.ICE-unix/2589'), ('INVOCATION_ID', 'b425d5abacac48beb484e274ef431d4b'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.XI8YK3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/sanah/Documents/imu/install/cpp_modbus:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:ffdb425b-a465-4bd5-8c98-2172accb6b15'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/sanah/Documents/imu/build/cpp_modbus'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/sanah/Documents/imu/install/cpp_modbus:/opt/ros/humble')]), 'shell': False}
+[5.474688] (cpp_modbus) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.475022] (cpp_modbus) StdoutLine: {'line': b'-- Installing: /home/sanah/Documents/imu/install/cpp_modbus/lib/cpp_modbus/cpp_modbus\n'}
+[5.476718] (cpp_modbus) StdoutLine: {'line': b'-- Set runtime path of "/home/sanah/Documents/imu/install/cpp_modbus/lib/cpp_modbus/cpp_modbus" to ""\n'}
+[5.477014] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus//launch\n'}
+[5.478232] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus//launch/modbus.py\n'}
+[5.478385] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/ament_index/resource_index/package_run_dependencies/cpp_modbus\n'}
+[5.478511] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/ament_index/resource_index/parent_prefix_path/cpp_modbus\n'}
+[5.478637] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/ament_prefix_path.sh\n'}
+[5.478759] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/ament_prefix_path.dsv\n'}
+[5.478880] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/path.sh\n'}
+[5.479048] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/path.dsv\n'}
+[5.479361] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.bash\n'}
+[5.479623] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.sh\n'}
+[5.480254] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.zsh\n'}
+[5.480552] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.dsv\n'}
+[5.480763] (cpp_modbus) StdoutLine: {'line': b'-- Installing: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/package.dsv\n'}
+[5.481358] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/ament_index/resource_index/packages/cpp_modbus\n'}
+[5.481645] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/cmake/cpp_modbusConfig.cmake\n'}
+[5.481887] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/cmake/cpp_modbusConfig-version.cmake\n'}
+[5.482283] (cpp_modbus) StdoutLine: {'line': b'-- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/package.xml\n'}
+[5.482470] (cpp_modbus) CommandEnded: {'returncode': 0}
+[5.503434] (cpp_modbus) JobEnded: {'identifier': 'cpp_modbus', 'rc': 0}
+[5.504011] (-) EventReactorShutdown: {}

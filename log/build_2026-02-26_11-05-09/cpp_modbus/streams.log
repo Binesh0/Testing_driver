@@ -1,0 +1,28 @@
+[0.016s] Invoking command in '/home/sanah/Documents/imu/build/cpp_modbus': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/sanah/Documents/imu/build/cpp_modbus -- -j8 -l8
+[0.060s] [35m[1mConsolidate compiler generated dependencies of target cpp_modbus[0m
+[0.079s] [ 50%] [32mBuilding CXX object CMakeFiles/cpp_modbus.dir/src/modbus.cpp.o[0m
+[5.042s] [100%] [32m[1mLinking CXX executable cpp_modbus[0m
+[5.339s] [100%] Built target cpp_modbus
+[5.354s] Invoked command in '/home/sanah/Documents/imu/build/cpp_modbus' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/sanah/Documents/imu/build/cpp_modbus -- -j8 -l8
+[5.365s] Invoking command in '/home/sanah/Documents/imu/build/cpp_modbus': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/sanah/Documents/imu/build/cpp_modbus
+[5.373s] -- Install configuration: ""
+[5.373s] -- Installing: /home/sanah/Documents/imu/install/cpp_modbus/lib/cpp_modbus/cpp_modbus
+[5.376s] -- Set runtime path of "/home/sanah/Documents/imu/install/cpp_modbus/lib/cpp_modbus/cpp_modbus" to ""
+[5.376s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus//launch
+[5.377s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus//launch/modbus.py
+[5.377s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/ament_index/resource_index/package_run_dependencies/cpp_modbus
+[5.378s] -- Installing: /home/sanah/Documents/imu/install/cpp_modbus/share/ament_index/resource_index/parent_prefix_path/cpp_modbus
+[5.378s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/ament_prefix_path.sh
+[5.378s] -- Installing: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/ament_prefix_path.dsv
+[5.378s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/path.sh
+[5.378s] -- Installing: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/environment/path.dsv
+[5.378s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.bash
+[5.378s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.sh
+[5.378s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.zsh
+[5.379s] -- Installing: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/local_setup.dsv
+[5.379s] -- Installing: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/package.dsv
+[5.379s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/ament_index/resource_index/packages/cpp_modbus
+[5.379s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/cmake/cpp_modbusConfig.cmake
+[5.379s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/cmake/cpp_modbusConfig-version.cmake
+[5.379s] -- Up-to-date: /home/sanah/Documents/imu/install/cpp_modbus/share/cpp_modbus/package.xml
+[5.383s] Invoked command in '/home/sanah/Documents/imu/build/cpp_modbus' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/sanah/Documents/imu/build/cpp_modbus

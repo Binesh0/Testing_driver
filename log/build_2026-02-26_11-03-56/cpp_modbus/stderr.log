@@ -1,0 +1,15 @@
+[01m[K/home/sanah/Documents/imu/src/cpp_modbus/src/modbus.cpp:193:2:[m[K [01;31m[Kerror: [m[Kstray ‘[01m[K#[m[K’ in program
+  193 | }[01;31m[K#[m[Kinclude "rclcpp/rclcpp.hpp"
+      |  [01;31m[K^[m[K
+[01m[K/home/sanah/Documents/imu/src/cpp_modbus/src/modbus.cpp:193:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kinclude[m[K’ does not name a type
+  193 | }#[01;31m[Kinclude[m[K "rclcpp/rclcpp.hpp"
+      |   [01;31m[K^~~~~~~[m[K
+[01m[K/home/sanah/Documents/imu/src/cpp_modbus/src/modbus.cpp:378:5:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kint main(int, char**)[m[K’
+  378 | int [01;31m[Kmain[m[K(int argc, char *argv[])
+      |     [01;31m[K^~~~[m[K
+[01m[K/home/sanah/Documents/imu/src/cpp_modbus/src/modbus.cpp:186:5:[m[K [01;36m[Knote: [m[K‘[01m[Kint main(int, char**)[m[K’ previously defined here
+  186 | int [01;36m[Kmain[m[K(int argc, char *argv[])
+      |     [01;36m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/cpp_modbus.dir/build.make:76: CMakeFiles/cpp_modbus.dir/src/modbus.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/cpp_modbus.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
