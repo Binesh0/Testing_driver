@@ -1,6 +1,0 @@
-Invoking command in '/home/sanah/Documents/imu/build/cpp_modbus': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/sanah/Documents/imu/src/cpp_modbus -DCMAKE_INSTALL_PREFIX=/home/sanah/Documents/imu/install/cpp_modbus
-Invoked command in '/home/sanah/Documents/imu/build/cpp_modbus' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/sanah/Documents/imu/src/cpp_modbus -DCMAKE_INSTALL_PREFIX=/home/sanah/Documents/imu/install/cpp_modbus
-Invoking command in '/home/sanah/Documents/imu/build/cpp_modbus': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sanah/Documents/imu/build/cpp_modbus -- -j8 -l8
-Invoked command in '/home/sanah/Documents/imu/build/cpp_modbus' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/sanah/Documents/imu/build/cpp_modbus -- -j8 -l8
-Invoking command in '/home/sanah/Documents/imu/build/cpp_modbus': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sanah/Documents/imu/build/cpp_modbus
-Invoked command in '/home/sanah/Documents/imu/build/cpp_modbus' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/sanah/Documents/imu/build/cpp_modbus

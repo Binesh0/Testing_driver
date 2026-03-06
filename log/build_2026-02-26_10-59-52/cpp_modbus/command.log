@@ -1,2 +1,0 @@
-Invoking command in '/home/sanah/Documents/imu/build/cpp_modbus': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/sanah/Documents/imu/build/cpp_modbus -- -j8 -l8
-Invoked command in '/home/sanah/Documents/imu/build/cpp_modbus' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/sanah/Documents/imu/build/cpp_modbus -- -j8 -l8
